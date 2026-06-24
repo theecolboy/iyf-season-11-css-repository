@@ -1,0 +1,278 @@
+/* =========================
+   CSS RESET
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root{
+    /* Colors */
+    --color-primary:#2563eb;
+    --color-secondary:#f59e0b;
+    --color-background:#f8fafc;
+    --color-text:#1e293b;
+    --color-muted:#64748b;
+    --color-primary-light:#60a5fa;
+    --color-primary-dark:#1d4ed8;
+
+    /* Typography */
+    --font-xs:0.75rem;
+    --font-sm:0.875rem;
+    --font-base:1rem;
+    --font-lg:1.125rem;
+    --font-xl:1.25rem;
+    --font-2xl:1.5rem;
+    --font-3xl:1.875rem;
+    --font-4xl:2.25rem;
+
+    /* Spacing */
+    --space-sm:10px;
+    --space-md:20px;
+    --space-lg:40px;
+}
+
+/* =========================
+   BODY
+========================= */
+body{
+    font-family: Arial, sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    background:var(--color-background);
+    color:var(--color-text);
+}
+
+/* =========================
+   IMAGES
+========================= */
+img{
+    max-width:100%;
+    display:block;
+    border-radius:10px;
+}
+
+/* =========================
+   HEADER
+========================= */
+header{
+    background:var(--color-primary);
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+nav{
+    margin-top:20px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--color-secondary);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1{
+    font-size:var(--font-4xl);
+    margin-bottom:15px;
+}
+
+h2{
+    font-size:var(--font-3xl);
+    margin-bottom:15px;
+    color:var(--color-primary-dark);
+}
+
+h3{
+    font-size:var(--font-2xl);
+    margin-bottom:10px;
+}
+
+p{
+    margin-bottom:15px;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+main{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+section{
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   LISTS
+========================= */
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* =========================
+   LINKS
+========================= */
+a{
+    color:var(--color-primary);
+    transition:0.3s;
+}
+
+a:hover{
+    color:var(--color-secondary);
+}
+
+/* =========================
+   ADDRESS
+========================= */
+address{
+    font-style:normal;
+    line-height:2;
+}
+
+/* =========================
+   DETAILS
+========================= */
+details{
+    margin-top:15px;
+}
+
+summary{
+    cursor:pointer;
+    font-weight:bold;
+    color:var(--color-primary);
+}
+
+/* =========================
+   BLOCKQUOTE
+========================= */
+blockquote{
+    border-left:5px solid var(--color-secondary);
+    padding-left:15px;
+    margin:20px 0;
+    font-style:italic;
+}
+
+/* =========================
+   BUTTON STYLE
+========================= */
+.button{
+    display:inline-block;
+    background:var(--color-primary);
+    color:white;
+    padding:12px 24px;
+    border-radius:5px;
+    text-decoration:none;
+    transition:all 0.3s ease;
+}
+
+.button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   FOCUS STATES
+========================= */
+a:focus,
+button:focus{
+    outline:2px solid var(--color-secondary);
+    outline-offset:2px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+    text-align:center;
+    background:var(--color-primary-dark);
+    color:white;
+    padding:20px;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (min-width:768px){
+
+    .hero{
+        display:flex;
+        align-items:center;
+        gap:30px;
+    }
+
+    .hero img{
+        width:300px;
+    }
+}
+
+/* =========================
+   DESKTOP
+========================= */
+@media (min-width:1024px){
+
+    nav ul{
+        justify-content:flex-end;
+    }
+
+    header{
+        text-align:left;
+        padding:40px 80px;
+    }
+
+    main{
+        width:85%;
+    }
+}
+
+/* =========================
+   LARGE SCREENS
+========================= */
+@media (min-width:1280px){
+
+    body{
+        font-size:18px;
+    }
+
+    h1{
+        font-size:3rem;
+    }
+}

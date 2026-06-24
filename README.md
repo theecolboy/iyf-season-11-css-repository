@@ -1,18 +1,19 @@
-# IYF Season 11 Portfolio
+# IYF Season 11 CSS Portfolio
 
-A simple personal portfolio website created as a job submission for IYF Season 11. The page introduces Stephen Ndungu Kamande, highlights interests and skills, and provides contact information.
+A styled personal portfolio website created as a job submission for IYF Season 11. The project uses HTML and CSS to introduce Stephen Ndungu Kamande, highlight interests and skills, and provide contact information.
 
 ## Live Demo
 
-https://theecolboy.github.io/iyf-seson-11-portfolio/
+https://theecolboy.github.io/iyf-season-11-css-repository/
 
 ## Repository
 
-https://github.com/theecolboy/iyf-seson-11-portfolio
+https://github.com/theecolboy/iyf-season-11-css-repository
 
 ## Built With
 
 - HTML5
+- CSS3
 - Git and GitHub
 - GitHub Pages
 
